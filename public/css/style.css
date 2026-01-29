@@ -1,0 +1,139 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+.navbar {
+  background-color: white !important;
+  height: 5rem;
+}
+
+.fa-house {
+  color: #1609ca !important;
+  font-size: 2rem !important;
+}
+
+.nav-link {
+  color: #222222 !important;
+}
+
+h3 {
+  font-weight: 600 !important;
+  margin-top: 1rem !important;
+  margin-bottom: 2rem !important;
+}
+
+/* Footer Styling */
+.f-info {
+  text-align: center;
+  display: flex;
+  height: 8rem;
+  background-color: #ebebeb;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #777777;
+  /* The "grey line" */
+}
+
+.f-info-socials,
+.f-info-brand,
+.f-info-links {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.f-info-socials i {
+  font-size: 1.2rem;
+  margin: 0 0.5rem;
+}
+
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+  margin: 0 0.5rem;
+}
+
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+
+/* Listing Cards Styling */
+.listing-card {
+  border: none !important;
+  margin-bottom: 2.5rem;
+}
+
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+  height: 20rem !important;
+  /* Forces all images into a straight horizontal line */
+}
+
+.card-body {
+  padding: 0 !important;
+  margin-top: 0.5rem !important;
+}
+
+.card-text {
+  font-weight: 400 !important;
+  font-size: 0.95rem;
+}
+
+.card-text b {
+  font-weight: 600 !important;
+  font-size: 1.1rem;
+}
+
+.listing-link {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+/* Card Hover Effect */
+.listing-card:hover .card-img-top {
+  opacity: 0.8;
+}
+
+/* New/Edit Listing Form */
+.add-btn {
+  background-color: #1609ca !important;
+  border: none !important;
+  width: 5rem;
+  margin-bottom: 3rem !important;
+}
+
+/* Show Page Styling */
+.show-img {
+  height: 30vh;
+}
+
+.btns {
+  display: flex;
+  margin-bottom: 3rem !important;
+  gap: 1rem;
+}
+
+.btns form {
+  margin-bottom: 0;
+}
+
+.show-card {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.edit-btn {
+  background-color: #1609ca !important;
+  border: none !important;
+}
